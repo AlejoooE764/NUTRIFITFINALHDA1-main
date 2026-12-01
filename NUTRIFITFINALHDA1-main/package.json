@@ -1,0 +1,31 @@
+{
+  "name": "trainer-dashboard-mvc",
+  "version": "1.0.0",
+  "description": "A Node.js MVC application for managing exercise routines.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "mvc",
+    "express",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.13.0",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "nodemailer": "^7.0.5"
+  },
+  "devDependencies": {
+    "prisma": "^6.13.0",
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
